@@ -72,4 +72,4 @@ When a nano processor is built the interaction of the sub-components Program Cou
 
 **Important :**
 
-All the schematic (.sch) files are uploaded to the Git. These .sch files can be used to develop the nano-processor using Xilinx ISE. Otherwise simply program the microprocessor.bit file (uploaded to Git) to FPGA of BAYSYS2 Board to test the functionality. The hard coded machine code which is programmed into ROM can be changed.# 
+All the schematic (.sch) files are uploaded to the Git. These .sch files can be used to develop the nano-processor using Xilinx ISE. Otherwise simply program the microprocessor.bit file (uploaded to Git) to FPGA of BAYSYS2 Board to test the functionality. The hard coded machine code which is programmed into ROM can be changed.
